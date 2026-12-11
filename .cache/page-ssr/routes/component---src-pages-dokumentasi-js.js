@@ -1,94 +1,34 @@
 "use strict";
-exports.id = "component---src-pages-dokumentasi-js";
-exports.ids = ["component---src-pages-dokumentasi-js"];
+exports.id = 757;
+exports.ids = [757];
 exports.modules = {
 
-/***/ "./src/pages/dokumentasi.js?export=default":
-/*!*************************************************!*\
-  !*** ./src/pages/dokumentasi.js?export=default ***!
-  \*************************************************/
+/***/ 1795:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
+// ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ DokumentasiPage)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var gatsby__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! gatsby */ "./.cache/gatsby-browser-entry.js");
 
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  "default": () => (/* binding */ DokumentasiPage)
+});
 
-function DokumentasiPage() {
-  const komitmenKelompok = "Komitmen kepemimpinan kelompok: cerdas, berinisiatif, bertanggung jawab, dapat dipercaya, jujur, rela berkorban, serta dicintai & mencintai kelompoknya.";
-  const anggotaKelompok = [{
-    no: 1,
-    nama: "Nelsen Aprilian Chandra",
-    nim: "20266122005",
-    peran: "Ketua Pelaksana & Mentor Kelompok IPA",
-    highlight: false
-  }, {
-    no: 2,
-    nama: "Sheril Parisya Irawan",
-    nim: "20266122012",
-    peran: "Sekretaris & Mentor Bahasa Inggris",
-    highlight: false
-  }, {
-    no: 3,
-    nama: "Stella Juliana",
-    nim: "20266122016",
-    peran: "Bendahara & Mentor Matematika",
-    highlight: false
-  }, {
-    no: 4,
-    nama: "Juan Matthew Ciputra",
-    nim: "20266122004",
-    peran: "Divisi Acara & Mentor Bahasa Inggris",
-    highlight: false
-  }, {
-    no: 5,
-    nama: "Veronica Benga Kosa (Saya)",
-    nim: "20266122017",
-    peran: "Divisi Acara & Mentor Kelompok IPA",
-    highlight: true
-  }, {
-    no: 6,
-    nama: "Nessa Seluna",
-    nim: "20266122006",
-    peran: "Divisi Konsumsi & Mentor Matematika",
-    highlight: false
-  }, {
-    no: 7,
-    nama: "Samuel",
-    nim: "20266122008",
-    peran: "Divisi Dokumentasi",
-    highlight: false
-  }];
-  const videoDokumentasi = {
-    judul: "Video Dokumentasi Proyek",
-    youtubeWatchUrl: "https://youtu.be/iqQxE0a-ED4",
-    youtubeEmbedUrl: "https://www.youtube.com/embed/iqQxE0a-ED4"
-  };
-  const gdriveDokumentasiUrl = "https://drive.google.com";
-  const dokumenKarya = [{
-    src: "/images/dokumentasi/foto-1.jpg",
-    alt: "Foto bersama Kelompok 7 dan 17 anak Yayasan Rumah Anugrah",
-    caption: "Foto bersama Kelompok 7 & 17 anak Yayasan Rumah Anugrah"
-  }, {
-    src: "/images/dokumentasi/foto-2.jpg",
-    alt: "Tim lengkap Kelompok 7 Universitas Matana",
-    caption: "Tim lengkap Kelompok 7 Universitas Matana"
-  }, {
-    src: "/images/dokumentasi/foto-3.jpg",
-    alt: "Kebersamaan di sela sesi Fun Learning",
-    caption: "Kebersamaan di sela sesi Fun Learning"
-  }, {
-    src: "/images/dokumentasi/foto-4.jpg",
-    alt: "Pohon Harapan penuh impian dan doa anak-anak",
-    caption: "Pohon Harapan penuh impian & doa anak-anak"
-  }];
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("main", {
-    className: "doc-main"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("style", null, `
+// EXTERNAL MODULE: external "D:\\Portofolio_Kepemimpinan\\porto-indira\\node_modules\\react\\index.js"
+var external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_ = __webpack_require__(8822);
+var external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default = /*#__PURE__*/__webpack_require__.n(external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_);
+// EXTERNAL MODULE: ./.cache/gatsby-browser-entry.js + 11 modules
+var gatsby_browser_entry = __webpack_require__(123);
+;// ./content/images/dokumentasi1.jpg
+/* harmony default export */ const dokumentasi1 = ("/static/dokumentasi1-fa9796fef21ee2acb6f6a2ee7bf29800.jpg");
+;// ./content/images/dokumentasi2.jpg
+/* harmony default export */ const dokumentasi2 = ("/static/dokumentasi2-00459dc047bb2a417f23ac7d65672b64.jpg");
+;// ./content/images/dokumentasi3.jpg
+/* harmony default export */ const dokumentasi3 = ("/static/dokumentasi3-e3ea1fb4a6a108c94cead9bce85309ab.jpg");
+;// ./content/images/dokumentasi4.jpg
+/* harmony default export */ const dokumentasi4 = ("/static/dokumentasi4-ae36564bc233a545021fde63a6eb3aed.jpg");
+;// ./src/pages/dokumentasi.js
+function DokumentasiPage(){const komitmenKelompok="Komitmen kepemimpinan kelompok: cerdas, berinisiatif, bertanggung jawab, dapat dipercaya, jujur, rela berkorban, serta dicintai & mencintai kelompoknya.";const anggotaKelompok=[{no:1,nama:"Nelsen Aprilian Chandra",nim:"20266122005",peran:"Ketua Pelaksana & Mentor Kelompok IPA",highlight:false},{no:2,nama:"Sheril Parisya Irawan",nim:"20266122012",peran:"Sekretaris & Mentor Bahasa Inggris",highlight:false},{no:3,nama:"Stella Juliana",nim:"20266122016",peran:"Bendahara & Mentor Matematika",highlight:false},{no:4,nama:"Juan Matthew Ciputra (Saya)",nim:"20266122004",peran:"Divisi Acara & Mentor Bahasa Inggris",highlight:true},{no:5,nama:"Veronica Benga Kosa",nim:"20266122017",peran:"Divisi Acara & Mentor Kelompok IPA",highlight:false},{no:6,nama:"Nessa Seluna",nim:"20266122006",peran:"Divisi Konsumsi & Mentor Matematika",highlight:false},{no:7,nama:"Samuel",nim:"20266122008",peran:"Divisi Dokumentasi",highlight:false}];const videoDokumentasi={judul:"Video Dokumentasi Proyek",youtubeWatchUrl:"https://youtu.be/iqQxE0a-ED4",youtubeEmbedUrl:"https://www.youtube.com/embed/iqQxE0a-ED4"};const gdriveDokumentasiUrl="https://drive.google.com";const dokumenKarya=[{src:dokumentasi1,alt:"Foto bersama anggota kelompok dan anak-anak Yayasan Rumah Anugrah",caption:"Foto bersama tim & anak-anak Yayasan Rumah Anugrah"},{src:dokumentasi2,alt:"Aktivitas permainan interaktif berdiri bersama anak-anak",caption:"Permainan interaktif bersama di ruang kegiatan"},{src:dokumentasi3,alt:"Sesi belajar dan bincang melingkar di atas tikar",caption:"Sesi belajar & diskusi melingkar di atas tikar"},{src:dokumentasi4,alt:"Sesi bermain kartu bersama anak-anak di atas tikar",caption:"Bermain kartu bersama di sela kegiatan"}];return/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("main",{className:"doc-main"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("style",null,`
         .doc-main {
           min-height: 100vh;
           background-color: #121212;
@@ -329,92 +269,7 @@ function DokumentasiPage() {
             font-size: 0.82rem;
           }
         }
-      `), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-container"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-back-wrap"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement(gatsby__WEBPACK_IMPORTED_MODULE_1__.Link, {
-    to: "/",
-    className: "doc-back-link"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("span", null, "\u2190"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("span", null, "Kembali ke Portofolio"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("section", {
-    className: "doc-card"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("h1", {
-    className: "doc-title"
-  }, "Daftar Anggota Kelompok 7 & Pembagian Tugas"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("p", {
-    className: "doc-subtitle"
-  }, komitmenKelompok), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-table-wrap"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("table", {
-    className: "doc-table"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("thead", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("th", {
-    style: {
-      width: "56px"
-    }
-  }, "NO"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("th", null, "NAMA ANGGOTA"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("th", null, "NIM"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("th", null, "DIVISI & PERAN LAPANGAN"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("tbody", null, anggotaKelompok.map(row => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("tr", {
-    key: row.no,
-    className: row.highlight ? "is-highlight" : undefined
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("td", null, row.no), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("td", {
-    style: {
-      color: "#FFFFFF",
-      fontWeight: 700
-    }
-  }, row.nama), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("td", {
-    style: {
-      fontVariantNumeric: "tabular-nums"
-    }
-  }, row.nim), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("td", null, row.peran))))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("section", {
-    className: "doc-card"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-video-header"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("h2", {
-    className: "doc-title",
-    style: {
-      margin: 0
-    }
-  }, videoDokumentasi.judul), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("a", {
-    href: videoDokumentasi.youtubeWatchUrl,
-    target: "_blank",
-    rel: "noopener noreferrer",
-    className: "doc-yt-btn"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("span", null, "Buka di YouTube"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("span", null, "\u2197"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-video-box"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("iframe", {
-    src: videoDokumentasi.youtubeEmbedUrl,
-    title: videoDokumentasi.judul,
-    allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
-    allowFullScreen: true
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("p", {
-    className: "doc-link-text"
-  }, "Link publik:", " ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("a", {
-    href: videoDokumentasi.youtubeWatchUrl,
-    target: "_blank",
-    rel: "noopener noreferrer"
-  }, videoDokumentasi.youtubeWatchUrl))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("section", {
-    className: "doc-card doc-card--last"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("h2", {
-    className: "doc-title"
-  }, "Dokumen Karya & Kebersamaan Kelompok"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("p", {
-    className: "doc-subtitle"
-  }, "Momen bersama anak-anak Yayasan Rumah Anugrah & karya Pohon Harapan."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-gallery"
-  }, dokumenKarya.map((item, idx) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("figure", {
-    key: idx,
-    className: "doc-figure"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("div", {
-    className: "doc-thumb"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("img", {
-    src: item.src,
-    alt: item.alt
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("figcaption", {
-    className: "doc-caption"
-  }, item.caption)))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("p", {
-    className: "doc-more"
-  }, "Lihat selengkapnya", " ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default().createElement("a", {
-    href: gdriveDokumentasiUrl,
-    target: "_blank",
-    rel: "noopener noreferrer"
-  }, "klik disini")))));
-}
+      `),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-container"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-back-wrap"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement(gatsby_browser_entry.Link,{to:"/",className:"doc-back-link"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("span",null,"\u2190"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("span",null,"Kembali ke Portofolio"))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("section",{className:"doc-card"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("h1",{className:"doc-title"},"Daftar Anggota Kelompok 7 & Pembagian Tugas"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("p",{className:"doc-subtitle"},komitmenKelompok),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-table-wrap"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("table",{className:"doc-table"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("thead",null,/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("tr",null,/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("th",{style:{width:"56px"}},"NO"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("th",null,"NAMA ANGGOTA"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("th",null,"NIM"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("th",null,"DIVISI & PERAN LAPANGAN"))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("tbody",null,anggotaKelompok.map(row=>/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("tr",{key:row.no,className:row.highlight?"is-highlight":undefined},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("td",null,row.no),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("td",{style:{color:"#FFFFFF",fontWeight:700}},row.nama),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("td",{style:{fontVariantNumeric:"tabular-nums"}},row.nim),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("td",null,row.peran))))))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("section",{className:"doc-card"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-video-header"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("h2",{className:"doc-title",style:{margin:0}},videoDokumentasi.judul),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("a",{href:videoDokumentasi.youtubeWatchUrl,target:"_blank",rel:"noopener noreferrer",className:"doc-yt-btn"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("span",null,"Buka di YouTube"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("span",null,"\u2197"))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-video-box"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("iframe",{src:videoDokumentasi.youtubeEmbedUrl,title:videoDokumentasi.judul,allow:"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",allowFullScreen:true})),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("p",{className:"doc-link-text"},"Link publik:"," ",/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("a",{href:videoDokumentasi.youtubeWatchUrl,target:"_blank",rel:"noopener noreferrer"},videoDokumentasi.youtubeWatchUrl))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("section",{className:"doc-card doc-card--last"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("h2",{className:"doc-title"},"Dokumen Karya & Kebersamaan Kelompok"),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("p",{className:"doc-subtitle"},"Dokumentasi kegiatan bersama anak-anak Yayasan Rumah Anugrah."),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-gallery"},dokumenKarya.map((item,idx)=>/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("figure",{key:idx,className:"doc-figure"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("div",{className:"doc-thumb"},/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("img",{src:item.src,alt:item.alt})),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("figcaption",{className:"doc-caption"},item.caption)))),/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("p",{className:"doc-more"},"Lihat selengkapnya"," ",/*#__PURE__*/external_D_Portofolio_Kepemimpinan_porto_indira_node_modules_react_index_js_default().createElement("a",{href:gdriveDokumentasiUrl,target:"_blank",rel:"noopener noreferrer"},"klik disini")))));}
 
 /***/ })
 

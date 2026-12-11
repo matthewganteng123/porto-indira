@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkexample_site=self.webpackChunkexample_site||[]).push([[180],{3418:function(e,t,n){n.r(t),n.d(t,{default:function(){return i}});var l=n(6540),r=n(3660);function i(){return l.createElement(l.Fragment,null,l.createElement(r.G$,{title:"Imprint",useTitleTemplate:!0,noIndex:!0}),l.createElement(r.YW,null,l.createElement(r.v3,{sectionId:"imprint",heading:"Imprint"})))}}}]);
+//# sourceMappingURL=component---src-pages-imprint-js-6f4367d2fa3acb63e01e.js.map

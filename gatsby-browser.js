@@ -1,23 +1,42 @@
 import "./src/styles/global.css";
 import heroBgImage from "./content/images/kepemimpinan.png";
 
-const updateNavbarOnScroll = () => {
+let heroAnimated = false;
+let rafId = null;
+
+const getScrollY = () => {
+  if (typeof window === "undefined") return 0;
+  return Math.max(
+    window.scrollY || 0,
+    window.pageYOffset || 0,
+    document.documentElement ? document.documentElement.scrollTop || 0 : 0,
+    document.body ? document.body.scrollTop || 0 : 0
+  );
+};
+
+const applyNavbarState = () => {
+  rafId = null;
   if (typeof window === "undefined") return;
 
-  const currentScroll =
-    window.scrollY ||
-    window.pageYOffset ||
-    document.documentElement.scrollTop ||
-    0;
+  const scrolled = getScrollY() > 36;
+  document.documentElement.classList.toggle("nav-scrolled", scrolled);
+  if (document.body) {
+    document.body.classList.toggle("nav-scrolled", scrolled);
+  }
+};
 
-  const isScrolled = currentScroll > 30;
-  document.documentElement.classList.toggle("nav-scrolled", isScrolled);
-  document.body.classList.toggle("nav-scrolled", isScrolled);
+const updateNavbarState = () => {
+  if (typeof window === "undefined") return;
+  if (rafId !== null) return;
+  rafId = window.requestAnimationFrame(applyNavbarState);
 };
 
 const runHeroAnimations = () => {
-  if (typeof window === "undefined") return;
-  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (typeof window === "undefined" || heroAnimated) return;
+  if (
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
     return;
   }
 
@@ -28,20 +47,23 @@ const runHeroAnimations = () => {
 
   if (!heroRoot) return;
 
-  const targets = Array.from(
-    heroRoot.querySelectorAll("h1, h2, h3, p")
-  ).filter((el) => el.textContent && el.textContent.trim().length > 0);
+  const targets = Array.from(heroRoot.querySelectorAll("h1, h2, h3, p")).filter(
+    (el) => el.textContent && el.textContent.trim().length > 0
+  );
+
+  if (!targets.length) return;
+  heroAnimated = true;
 
   targets.forEach((el, index) => {
     if (typeof el.animate === "function") {
       el.animate(
         [
-          { opacity: 0, transform: "translateY(22px)" },
+          { opacity: 0, transform: "translateY(14px)" },
           { opacity: 1, transform: "translateY(0px)" },
         ],
         {
-          duration: 800,
-          delay: index * 140,
+          duration: 600,
+          delay: index * 100,
           easing: "cubic-bezier(0.22, 1, 0.36, 1)",
           fill: "both",
         }
@@ -62,7 +84,7 @@ export const onClientEntry = () => {
     `url("${heroBgImage}")`
   );
 
-  const forceTop = () => {
+  const resetTop = () => {
     if (window.location.hash) {
       window.history.replaceState(
         null,
@@ -71,35 +93,37 @@ export const onClientEntry = () => {
       );
     }
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-    updateNavbarOnScroll();
+    applyNavbarState();
   };
 
-  forceTop();
-  window.addEventListener("load", () => {
-    forceTop();
-    runHeroAnimations();
-  }, { once: true });
-  window.addEventListener("scroll", updateNavbarOnScroll, {
+  resetTop();
+
+  window.addEventListener(
+    "load",
+    () => {
+      resetTop();
+      runHeroAnimations();
+    },
+    { once: true }
+  );
+
+  window.addEventListener("scroll", updateNavbarState, { passive: true });
+  document.addEventListener("scroll", updateNavbarState, {
     passive: true,
     capture: true,
   });
-  document.addEventListener("scroll", updateNavbarOnScroll, {
-    passive: true,
-    capture: true,
-  });
-  window.addEventListener("resize", updateNavbarOnScroll, { passive: true });
-  requestAnimationFrame(() => requestAnimationFrame(forceTop));
+  window.addEventListener("resize", updateNavbarState, { passive: true });
 };
 
 export const onInitialClientRender = () => {
   if (typeof window === "undefined") return;
   window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  updateNavbarOnScroll();
-  setTimeout(runHeroAnimations, 60);
+  applyNavbarState();
+  requestAnimationFrame(runHeroAnimations);
 };
 
 export const onRouteUpdate = () => {
   if (typeof window === "undefined") return;
-  updateNavbarOnScroll();
-  setTimeout(runHeroAnimations, 60);
+  applyNavbarState();
+  requestAnimationFrame(runHeroAnimations);
 };

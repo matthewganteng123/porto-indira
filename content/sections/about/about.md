@@ -9,6 +9,7 @@ imageAlt: 'About - Portofolio Kepemimpinan'
   </div>
   <div style="margin-bottom: 6px;"><strong>Nama</strong> : Juan Matthew Ciputra</div>
   <div style="margin-bottom: 6px;"><strong>NIM</strong> : 20266122004</div>
+   <div style="margin-bottom: 6px;"><strong>Kampus</strong> : Universitas Matana</div>
   <div style="margin-bottom: 6px;"><strong>Program Studi</strong> : Manajemen A2</div>
   <div><strong>Mata Kuliah</strong> : <span style="border: 1px solid #a1a1aa; border-radius: 999px; padding: 2px 12px; font-size: 16px;">Kepemimpinan Berkelanjutan</span></div>
 </div>

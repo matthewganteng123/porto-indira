@@ -2,6 +2,7 @@ html,
 body {
   margin: 0 !important;
   padding: 0 !important;
+  background-color: #121212 !important;
   scroll-behavior: smooth;
 }
 
@@ -38,12 +39,17 @@ section[class*="Hero"],
 div[class*="HeroSection"],
 div[class*="hero-section"] {
   position: relative;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
   background-color: #121212 !important;
   background-image:
     linear-gradient(
       to bottom,
-      rgba(18, 18, 18, 0.42) 0%,
-      rgba(18, 18, 18, 0.62) 72%,
+      rgba(18, 18, 18, 0.48) 0%,
+      rgba(18, 18, 18, 0.68) 72%,
       rgba(18, 18, 18, 1) 100%
     ),
     var(--hero-bg-url) !important;
@@ -52,82 +58,154 @@ div[class*="hero-section"] {
   background-repeat: no-repeat !important;
   margin-top: -160px !important;
   margin-bottom: 0 !important;
-  padding-top: 196px !important;
-  padding-bottom: 80px !important;
+  padding-top: 215px !important;
+  padding-bottom: 96px !important;
 }
 
-/* Posisi paling atas (belum scroll): bar transparan di desktop & mobile */
-html:not(.nav-scrolled) body:not(.nav-scrolled) header,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"],
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"],
-html:not(.nav-scrolled) body:not(.nav-scrolled) header nav,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"] nav,
-html:not(.nav-scrolled) body:not(.nav-scrolled) header nav ul,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav ul,
-html:not(.nav-scrolled) body:not(.nav-scrolled) header nav li,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav li,
-html:not(.nav-scrolled) body:not(.nav-scrolled) header nav a,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav a,
-html:not(.nav-scrolled) body:not(.nav-scrolled) header a,
-html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] a {
+/* Paksa semua wrapper & elemen di dalam Hero rata tengah & rapat */
+section[id*="hero"] div,
+section[class*="Hero"] div,
+div[class*="HeroSection"] div,
+div[class*="hero-section"] div {
+  width: 100% !important;
+  max-width: 780px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 0 !important;
+}
+
+section[id*="hero"] h1,
+section[id*="hero"] h2,
+section[id*="hero"] p,
+section[id*="hero"] span,
+section[class*="Hero"] h1,
+section[class*="Hero"] h2,
+section[class*="Hero"] p,
+section[class*="Hero"] span,
+div[class*="HeroSection"] h1,
+div[class*="HeroSection"] h2,
+div[class*="HeroSection"] p,
+div[class*="HeroSection"] span,
+div[class*="hero-section"] h1,
+div[class*="hero-section"] h2,
+div[class*="hero-section"] p,
+div[class*="hero-section"] span {
+  display: block !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  align-self: center !important;
+  text-align: center !important;
+  letter-spacing: -0.015em;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8);
+}
+
+/* Baris 1: "Hai selamat datang di....." diperbesar & dirapatkan ke judul */
+section[id*="hero"] [class*="Intro"],
+section[id*="hero"] [class*="intro"],
+section[class*="Hero"] [class*="Intro"],
+section[class*="Hero"] [class*="intro"],
+section[id*="hero"] p:first-of-type,
+section[class*="Hero"] p:first-of-type {
+  max-width: 100% !important;
+  margin-top: 0 !important;
+  margin-bottom: -0.22rem !important;
+  padding-bottom: 0 !important;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.08 !important;
+  color: #FFFFFF !important;
+}
+
+/* Baris 2 & 3: "Portofolio Kepemimpinan" + "Keberlanjutan" */
+section[id*="hero"] h1,
+section[class*="Hero"] h1,
+div[class*="HeroSection"] h1,
+div[class*="hero-section"] h1 {
+  max-width: 24ch !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  font-size: clamp(1.65rem, 3.3vw, 2.4rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  color: #FFFFFF !important;
+}
+
+/* Navbar fixed di atas layar */
+header,
+[class*="Header"] {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 999 !important;
+  background-color: rgba(18, 18, 18, 0) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
+  transition:
+    background-color 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease !important;
+}
+
+/* Saat di posisi paling atas: transparan */
+html:not(.nav-scrolled) header,
+html:not(.nav-scrolled) [class*="Header"],
+body:not(.nav-scrolled) header,
+body:not(.nav-scrolled) [class*="Header"] {
+  background-color: rgba(18, 18, 18, 0) !important;
+  border-bottom-color: rgba(255, 255, 255, 0) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
+}
+
+/* Saat di-scroll: latar gelap semi-transparan + blur */
+html.nav-scrolled header,
+html.nav-scrolled [class*="Header"],
+body.nav-scrolled header,
+body.nav-scrolled [class*="Header"] {
+  background-color: rgba(18, 18, 18, 0.72) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* Hilangkan kotak latar pada item menu/link agar menyatu dengan bar */
+header nav,
+[class*="Header"] nav,
+header nav ul,
+[class*="Header"] nav ul,
+header nav li,
+[class*="Header"] nav li,
+header nav a,
+[class*="Header"] nav a,
+header a,
+[class*="Header"] a {
   background-color: transparent !important;
   background: transparent !important;
   box-shadow: none !important;
 }
 
-header,
-[class*="Header"],
-[class*="header"] {
-  position: sticky !important;
-  top: 0 !important;
-  z-index: 999 !important;
-  border-bottom: 1px solid transparent !important;
-  transition:
-    background-color 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease !important;
-}
-
 /* Pastikan tombol burger & ikon menu mobile selalu terlihat */
 header button,
 [class*="Header"] button,
-[class*="header"] button,
 header [class*="Burger"],
 header [class*="burger"],
 [class*="Header"] [class*="Burger"],
 [class*="Header"] [class*="burger"] {
   opacity: 1 !important;
   visibility: visible !important;
-}
-
-/* Saat di-scroll: bar header & topbar mobile langsung menjadi hitam pekat #121212 */
-html.nav-scrolled header,
-html.nav-scrolled [class*="Header"],
-html.nav-scrolled [class*="header"],
-body.nav-scrolled header,
-body.nav-scrolled [class*="Header"],
-body.nav-scrolled [class*="header"] {
-  background-color: #121212 !important;
-  background: #121212 !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65) !important;
-}
-
-html.nav-scrolled header nav,
-html.nav-scrolled [class*="Header"] nav,
-html.nav-scrolled [class*="header"] nav,
-body.nav-scrolled header nav,
-body.nav-scrolled [class*="Header"] nav,
-body.nav-scrolled [class*="header"] nav,
-html.nav-scrolled header a,
-html.nav-scrolled [class*="Header"] a,
-html.nav-scrolled [class*="header"] a,
-body.nav-scrolled header a,
-body.nav-scrolled [class*="Header"] a,
-body.nav-scrolled [class*="header"] a {
-  background-color: transparent !important;
-  background: transparent !important;
 }
 
 /* Jarak bersih di atas bagian Profile tanpa membesarkan background Hero */
@@ -157,27 +235,9 @@ body.nav-scrolled [class*="header"] a {
   }
 
   header,
-  [class*="Header"],
-  [class*="header"] {
+  [class*="Header"] {
     padding-top: 8px !important;
     padding-bottom: 8px !important;
-  }
-
-  html:not(.nav-scrolled) body:not(.nav-scrolled) header,
-  html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"],
-  html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"] {
-    background-color: transparent !important;
-    background: transparent !important;
-  }
-
-  html.nav-scrolled header,
-  html.nav-scrolled [class*="Header"],
-  html.nav-scrolled [class*="header"],
-  body.nav-scrolled header,
-  body.nav-scrolled [class*="Header"],
-  body.nav-scrolled [class*="header"] {
-    background-color: #121212 !important;
-    background: #121212 !important;
   }
 
   header a,
@@ -192,22 +252,29 @@ body.nav-scrolled [class*="header"] a {
     background-size: cover !important;
     background-position: center 20% !important;
     margin-top: -120px !important;
-    padding-top: 144px !important;
-    padding-bottom: 36px !important;
+    padding-top: 156px !important;
+    padding-bottom: 56px !important;
+  }
+
+  section[id*="hero"] [class*="Intro"],
+  section[id*="hero"] [class*="intro"],
+  section[class*="Hero"] [class*="Intro"],
+  section[class*="Hero"] [class*="intro"],
+  [class*="Hero"] p:first-of-type,
+  [class*="hero"] p:first-of-type {
+    margin-bottom: -0.15rem !important;
+    font-size: 1.4rem !important;
+    line-height: 1.1 !important;
   }
 
   [class*="Hero"] h1,
   [class*="Hero"] h2,
   [class*="hero"] h1,
   [class*="hero"] h2 {
-    font-size: 1.45rem !important;
-    line-height: 1.25 !important;
-  }
-
-  [class*="Hero"] p,
-  [class*="hero"] p {
-    font-size: 0.88rem !important;
-    line-height: 1.45 !important;
+    max-width: 24ch !important;
+    margin-top: 0 !important;
+    font-size: 1.35rem !important;
+    line-height: 1.15 !important;
   }
 
   [class*="Hero"] ~ section,
@@ -240,5 +307,10 @@ body.nav-scrolled [class*="header"] a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  header,
+  [class*="Header"] {
+    transition: none !important;
   }
 }

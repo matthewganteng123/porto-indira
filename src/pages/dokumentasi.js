@@ -1,5 +1,9 @@
 import React from "react";
 import { Link } from "gatsby";
+import dok1 from "../../content/images/dokumentasi1.jpg";
+import dok2 from "../../content/images/dokumentasi2.jpg";
+import dok3 from "../../content/images/dokumentasi3.jpg";
+import dok4 from "../../content/images/dokumentasi4.jpg";
 
 export default function DokumentasiPage() {
   const komitmenKelompok =
@@ -29,17 +33,17 @@ export default function DokumentasiPage() {
     },
     {
       no: 4,
-      nama: "Juan Matthew Ciputra",
+      nama: "Juan Matthew Ciputra (Saya)",
       nim: "20266122004",
       peran: "Divisi Acara & Mentor Bahasa Inggris",
-      highlight: false,
+      highlight: true,
     },
     {
       no: 5,
-      nama: "Veronica Benga Kosa (Saya)",
+      nama: "Veronica Benga Kosa",
       nim: "20266122017",
       peran: "Divisi Acara & Mentor Kelompok IPA",
-      highlight: true,
+      highlight: false,
     },
     {
       no: 6,
@@ -67,24 +71,24 @@ export default function DokumentasiPage() {
 
   const dokumenKarya = [
     {
-      src: "/images/dokumentasi/foto-1.jpg",
-      alt: "Foto bersama Kelompok 7 dan 17 anak Yayasan Rumah Anugrah",
-      caption: "Foto bersama Kelompok 7 & 17 anak Yayasan Rumah Anugrah",
+      src: dok1,
+      alt: "Foto bersama anggota kelompok dan anak-anak Yayasan Rumah Anugrah",
+      caption: "Foto bersama tim & anak-anak Yayasan Rumah Anugrah",
     },
     {
-      src: "/images/dokumentasi/foto-2.jpg",
-      alt: "Tim lengkap Kelompok 7 Universitas Matana",
-      caption: "Tim lengkap Kelompok 7 Universitas Matana",
+      src: dok2,
+      alt: "Aktivitas permainan interaktif berdiri bersama anak-anak",
+      caption: "Permainan interaktif bersama di ruang kegiatan",
     },
     {
-      src: "/images/dokumentasi/foto-3.jpg",
-      alt: "Kebersamaan di sela sesi Fun Learning",
-      caption: "Kebersamaan di sela sesi Fun Learning",
+      src: dok3,
+      alt: "Sesi belajar dan bincang melingkar di atas tikar",
+      caption: "Sesi belajar & diskusi melingkar di atas tikar",
     },
     {
-      src: "/images/dokumentasi/foto-4.jpg",
-      alt: "Pohon Harapan penuh impian dan doa anak-anak",
-      caption: "Pohon Harapan penuh impian & doa anak-anak",
+      src: dok4,
+      alt: "Sesi bermain kartu bersama anak-anak di atas tikar",
+      caption: "Bermain kartu bersama di sela kegiatan",
     },
   ];
 
@@ -425,8 +429,7 @@ export default function DokumentasiPage() {
             Dokumen Karya &amp; Kebersamaan Kelompok
           </h2>
           <p className="doc-subtitle">
-            Momen bersama anak-anak Yayasan Rumah Anugrah &amp; karya Pohon
-            Harapan.
+            Dokumentasi kegiatan bersama anak-anak Yayasan Rumah Anugrah.
           </p>
 
           <div className="doc-gallery">
