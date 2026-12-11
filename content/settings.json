@@ -20,15 +20,14 @@
         }
     },
     "siteConfiguration": {
-        "logo": { "text": "Gatsby" },
+        "logo": { "text": "Matthew" },
         "navigation": {
             "header": [
-                { "label": "About", "url": "/#about" },
-                { "label": "Blog", "url": "/blog" },
-                { "label": "Features", "url": "/#features" },
-                { "label": "Github", "url": "/#github" }
+                { "label": "Profile", "url": "/#profile" },
+                { "label": "Project", "url": "/#project" },
+                { "label": "Module", "url": "/module" }
             ],
-            "ctaButton": { "openNewTab": true, "label": "Resume", "url": "/resume.pdf" },
+            "ctaButton": { "openNewTab": false, "label": "", "url": "" },
             "footer": [
                 { "label": "Privacy", "url": "/privacy" },
                 { "label": "Imprint", "url": "/imprint" }

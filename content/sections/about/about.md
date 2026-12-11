@@ -1,14 +1,14 @@
 ---
-imageSrc: '../../images/charles-deluvio-DgoyKNgPiFQ-unsplash.jpg'
-imageAlt: 'About Gatsby Theme Portfolio Minimal'
+imageSrc: '../../images/mukagw2.png'
+imageAlt: 'About - Portofolio Kepemimpinan'
 ---
 
-Portfolio Minimal is a Gatsby Theme that creates outstanding one-pages portfolio within minutes!
-
-It has predefined sections for your bio, skills, projects, and contact details. If you are a writer on Medium, you can integrate your latest articles in a distinct section as well. While building the theme, I tried to keep the setup as simple as possible while keeping everything configurable if you like to.
-
-Using theme composition, you can easily customize the CSS theme to your own preferences - e.g. change colors, fonts, etc.
-
-Last but not least, it has some cool features you can opt-in to: Dark Mode, Splash Screen, Cookie Banner, and more to find out :)
-
-Photo by <a href="https://unsplash.com/@charlesdeluvio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="nofollow noopener noreferrer" aria-label="External Link"><u>Charles Deluvio</u></a> on Unsplash
+<div style="border: 1px solid #d4d4d8; border-left: 4px solid #3f3f46; border-radius: 8px; padding: 20px 24px; margin: 12px 0; font-size: 18px; line-height: 1.65;">
+  <div style="font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 12px;">
+    Profil Mahasiswa
+  </div>
+  <div style="margin-bottom: 6px;"><strong>Nama</strong> : Juan Matthew Ciputra</div>
+  <div style="margin-bottom: 6px;"><strong>NIM</strong> : 20266122004</div>
+  <div style="margin-bottom: 6px;"><strong>Program Studi</strong> : Manajemen A2</div>
+  <div><strong>Mata Kuliah</strong> : <span style="border: 1px solid #a1a1aa; border-radius: 999px; padding: 2px 12px; font-size: 16px;">Kepemimpinan Berkelanjutan</span></div>
+</div>

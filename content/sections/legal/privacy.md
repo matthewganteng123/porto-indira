@@ -2,18 +2,16 @@
 sectionId: privacy
 ---
 
-Your privacy is important to me. It is my, YOURNAME, policy to respect your privacy regarding any information I may collect from you across my website, YOURDOMAIN.
+Privasi kamu penting bagi saya. Sebagai pemilik situs ini, Juan Matthew Ciputra, saya berkomitmen menghargai dan menjaga privasi terkait informasi apa pun yang mungkin saya terima atau kumpulkan melalui situs portofolio ini.
 
-I only ask for personal information when I truly need it to provide a service to you. I collect it by fair and lawful means, with your knowledge and consent. I also let you know why I am collecting it and how it will be used.
+Situs ini dibuat untuk keperluan dokumentasi akademik dan portofolio pribadi (seperti mata kuliah Kepemimpinan dan kegiatan terkait). Saya tidak mewajibkan pendaftaran akun atau pengumpulan data sensitif dari pengunjung. Jika kamu menghubungi saya secara langsung melalui email (`matthewazzah@gmail.com`) atau tautan kontak yang tersedia, informasi tersebut hanya digunakan untuk membalas pesan atau keperluan komunikasi yang relevan.
 
-I only retain collected information for as long as necessary to provide you with your requested service. What data I store, I'll protect within commercially acceptable means to prevent loss and theft, as well as unauthorised access, disclosure, copying, use or modification.
+Informasi komunikasi yang masuk hanya disimpan selama diperlukan untuk keperluan balasan atau arsip komunikasi yang wajar, dan diupayakan agar tidak disalahgunakan atau dibagikan secara sembarangan.
 
-I don’t share any personally identifying information publicly or with third-parties, except when required to by law.
+Saya tidak memperjualbelikan atau membagikan informasi pribadi pengunjung kepada pihak ketiga secara publik, kecuali jika diwajibkan oleh ketentuan hukum yang berlaku.
 
-My website may link to external sites that are not operated by me. Please be aware that I have no control over the content and practices of these sites, and cannot accept responsibility or liability for their respective privacy policies.
+Situs ini mungkin memuat tautan ke situs atau layanan eksternal (seperti media sosial, platform video, atau repositori kode). Saya tidak memiliki kendali atas isi maupun kebijakan privasi situs pihak ketiga tersebut, sehingga tanggung jawab atas kebijakan mereka berada pada masing-masing penyedia layanan.
 
-You are free to refuse my request for your personal information, with the understanding that I may be unable to provide you with some of your desired services.
+Jika ada pertanyaan mengenai halaman ini atau cara pengelolaan informasi kontak di situs ini, kamu bisa menghubungi saya melalui `matthewazzah@gmail.com`.
 
-Your continued use of my website will be regarded as acceptance of my practices around privacy and personal information. If you have any questions about how I handle user data and personal information, feel free to contact me.
-
-This policy is effective as of 22 September 2019. It has been generated with the help of GetTerms.io.
+Kebijakan privasi ini berlaku sejak 11 Desember 2026.

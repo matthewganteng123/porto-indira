@@ -1,0 +1,244 @@
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  scroll-behavior: smooth;
+}
+
+#about,
+#project,
+#projects {
+  scroll-margin-top: 88px;
+}
+
+[class*="SocialProfiles"],
+[class*="social-profiles"] {
+  display: none !important;
+}
+
+/* Sembunyikan gambar ilustrasi di samping Hero */
+[class*="Hero"] [class*="heroPhoto"],
+[class*="hero"] [class*="hero-photo"],
+[class*="Hero"] [class*="gatsby-image-wrapper"],
+[class*="hero"] [class*="gatsby-image-wrapper"],
+[class*="Hero"] img,
+[class*="hero"] img {
+  display: none !important;
+}
+
+/* Hindari background-image berulang pada elemen anak di dalam Hero */
+[class*="Hero"] *,
+[class*="hero"] * {
+  background-image: none !important;
+}
+
+/* Background ilustrasi proporsional sampai tepi atas layar */
+section[id*="hero"],
+section[class*="Hero"],
+div[class*="HeroSection"],
+div[class*="hero-section"] {
+  position: relative;
+  background-color: #121212 !important;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(18, 18, 18, 0.42) 0%,
+      rgba(18, 18, 18, 0.62) 72%,
+      rgba(18, 18, 18, 1) 100%
+    ),
+    var(--hero-bg-url) !important;
+  background-size: 100% auto !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  margin-top: -160px !important;
+  margin-bottom: 0 !important;
+  padding-top: 196px !important;
+  padding-bottom: 80px !important;
+}
+
+/* Posisi paling atas (belum scroll): bar transparan di desktop & mobile */
+html:not(.nav-scrolled) body:not(.nav-scrolled) header,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"],
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"],
+html:not(.nav-scrolled) body:not(.nav-scrolled) header nav,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"] nav,
+html:not(.nav-scrolled) body:not(.nav-scrolled) header nav ul,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav ul,
+html:not(.nav-scrolled) body:not(.nav-scrolled) header nav li,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav li,
+html:not(.nav-scrolled) body:not(.nav-scrolled) header nav a,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] nav a,
+html:not(.nav-scrolled) body:not(.nav-scrolled) header a,
+html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"] a {
+  background-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+header,
+[class*="Header"],
+[class*="header"] {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  border-bottom: 1px solid transparent !important;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease !important;
+}
+
+/* Pastikan tombol burger & ikon menu mobile selalu terlihat */
+header button,
+[class*="Header"] button,
+[class*="header"] button,
+header [class*="Burger"],
+header [class*="burger"],
+[class*="Header"] [class*="Burger"],
+[class*="Header"] [class*="burger"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Saat di-scroll: bar header & topbar mobile langsung menjadi hitam pekat #121212 */
+html.nav-scrolled header,
+html.nav-scrolled [class*="Header"],
+html.nav-scrolled [class*="header"],
+body.nav-scrolled header,
+body.nav-scrolled [class*="Header"],
+body.nav-scrolled [class*="header"] {
+  background-color: #121212 !important;
+  background: #121212 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65) !important;
+}
+
+html.nav-scrolled header nav,
+html.nav-scrolled [class*="Header"] nav,
+html.nav-scrolled [class*="header"] nav,
+body.nav-scrolled header nav,
+body.nav-scrolled [class*="Header"] nav,
+body.nav-scrolled [class*="header"] nav,
+html.nav-scrolled header a,
+html.nav-scrolled [class*="Header"] a,
+html.nav-scrolled [class*="header"] a,
+body.nav-scrolled header a,
+body.nav-scrolled [class*="Header"] a,
+body.nav-scrolled [class*="header"] a {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Jarak bersih di atas bagian Profile tanpa membesarkan background Hero */
+[class*="Hero"] ~ section,
+[class*="hero"] ~ section,
+#about,
+#project,
+#projects {
+  background-color: #121212 !important;
+  background-image: none !important;
+  margin-top: 120px !important;
+  padding-top: 48px !important;
+}
+
+/* Mobile responsive & compact */
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+
+  #about,
+  #project,
+  #projects {
+    scroll-margin-top: 64px !important;
+  }
+
+  header,
+  [class*="Header"],
+  [class*="header"] {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+
+  html:not(.nav-scrolled) body:not(.nav-scrolled) header,
+  html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="Header"],
+  html:not(.nav-scrolled) body:not(.nav-scrolled) [class*="header"] {
+    background-color: transparent !important;
+    background: transparent !important;
+  }
+
+  html.nav-scrolled header,
+  html.nav-scrolled [class*="Header"],
+  html.nav-scrolled [class*="header"],
+  body.nav-scrolled header,
+  body.nav-scrolled [class*="Header"],
+  body.nav-scrolled [class*="header"] {
+    background-color: #121212 !important;
+    background: #121212 !important;
+  }
+
+  header a,
+  [class*="Header"] a {
+    font-size: 0.9rem !important;
+  }
+
+  section[id*="hero"],
+  section[class*="Hero"],
+  div[class*="HeroSection"],
+  div[class*="hero-section"] {
+    background-size: cover !important;
+    background-position: center 20% !important;
+    margin-top: -120px !important;
+    padding-top: 144px !important;
+    padding-bottom: 36px !important;
+  }
+
+  [class*="Hero"] h1,
+  [class*="Hero"] h2,
+  [class*="hero"] h1,
+  [class*="hero"] h2 {
+    font-size: 1.45rem !important;
+    line-height: 1.25 !important;
+  }
+
+  [class*="Hero"] p,
+  [class*="hero"] p {
+    font-size: 0.88rem !important;
+    line-height: 1.45 !important;
+  }
+
+  [class*="Hero"] ~ section,
+  [class*="hero"] ~ section,
+  #about,
+  #project,
+  #projects {
+    margin-top: 28px !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+  }
+
+  section img,
+  #about img,
+  #project img,
+  #projects img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  [class*="Project"] [class*="card"],
+  [class*="project"] [class*="card"],
+  [class*="Article"] [class*="card"],
+  [class*="article"] [class*="card"] {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
