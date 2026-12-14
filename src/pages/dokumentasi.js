@@ -67,7 +67,7 @@ export default function DokumentasiPage() {
     youtubeEmbedUrl: "https://www.youtube.com/embed/iqQxE0a-ED4",
   };
 
-  const gdriveDokumentasiUrl = "https://drive.google.com";
+  const gdriveDokumentasiUrl = "https://drive.google.com/drive/folders/12fokaleXyyc4175v5Oz5Z1Up_fqJvNBW";
 
   const dokumenKarya = [
     {
